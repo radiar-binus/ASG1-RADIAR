@@ -1,0 +1,34 @@
+#include <stdio.h>
+
+int rectangle_area(int length, int width) {
+    return length * width;
+}
+
+int main(void) {
+    /* Deklarasi variabel di awal (aman untuk C90) */
+    int length, width, area;
+    int userLength, userWidth, userArea;
+    int ch;
+
+    /* Bagian 1: Print nama dan bahasa favorit */
+    printf("=== Bagian 1 ===\n");
+    printf("My name is Radiar Alwan Segara\n");
+    printf("My favorite programming language is C\n\n");
+
+    /* Bagian 2: Luas persegi panjang (nilai tetap 5 dan 3) */
+    printf("=== Bagian 2 ===\n");
+    length = 5;
+    width  = 3;
+    area   = rectangle_area(length, width);
+    printf("Rectangle area with fixed values (length=%d, width=%d): %d\n\n",
+           length, width, area);
+
+    /* Bagian 3: Luas persegi panjang (nilai user 17 dan 6) */
+    printf("=== Bagian 3 ===\n");
+    length = 17;
+    width  = 6;
+    area   = rectangle_area(length, width);
+    printf("Rectangle area with fixed values (length=%d, width=%d): %d\n\n",
+           length, width, area);
+    return 0;
+}
